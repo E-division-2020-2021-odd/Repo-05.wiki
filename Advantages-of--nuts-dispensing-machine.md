@@ -1,4 +1,4 @@
-# Advantages of nuts dispensing machine
+
 ## ADVANTAGES
 1. Automatic nut dispensers are typically compact in size and easy to setup at a work station because of its simple design
 2. Automatic nut dispenser doesn't contain a lot of moving parts
