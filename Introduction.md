@@ -9,7 +9,7 @@ AUTOMATIC ITEM DISPENSING MACHINE
  automatic dispensing machines. The company has received an order from a garage looking for a dispensing machine
  that can dispense items like keys, nuts ,and bolts. Garage is looking for a automated solution.
 ### INTRODUCTION:-
-                  * The first automatic item dispensing machine was invented by "SIMEON DENHAM" which was the first fully 
+                   * The first automatic item dispensing machine was invented by "SIMEON DENHAM" which was the first fully 
                     automated vending machine. 
                    * Vending machine is an automated machine that provides items such as Snacks, Beverages, Cigarettes and 
                     lottery tickets, etc to consumers after cash, a credit card or a specially designed card inserted into
