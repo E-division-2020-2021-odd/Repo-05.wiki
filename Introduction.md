@@ -5,16 +5,16 @@ AUTOMATIC ITEM DISPENSING MACHINE
 ***
 
 
- Automatic dispensing machine have their own importance in this pandemic era. JG industry is involved in manufacturing such 
+  Automatic dispensing machine have their own importance in this pandemic era. JG industry is involved in manufacturing such 
  automatic dispensing machines. The company has received an order from a garage looking for a dispensing machine
  that can dispense items like keys, nuts ,and bolts. Garage is looking for a automated solution.
 ### INTRODUCTION:-
                   * The first automatic item dispensing machine was invented by "SIMEON DENHAM" which was the first fully 
                     automated vending machine. 
-                  * Vending machine is an automated machine that provides items such as Snacks, Beverages, Cigarettes and 
+                   * Vending machine is an automated machine that provides items such as Snacks, Beverages, Cigarettes and 
                     lottery tickets, etc to consumers after cash, a credit card or a specially designed card inserted into
                     machine.
-                  * The first Vendor machine were developed in England in early 1880's and dispensed post cards.
+                   * The first Vendor machine were developed in England in early 1880's and dispensed post cards.
 
     HISTORY:-
 
