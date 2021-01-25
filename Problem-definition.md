@@ -5,17 +5,16 @@
  |Sl no | Questions | Answer | Objective | Function | Constraint |
  |------|-----------|--------|-----------|----------|------------|
  |1| Should the machine be portable or fixed at a point | portable | O | |  |
- |2| What should the size of machine required? | 2x8x6 | | | C |
+ |2| What should the size of machine required? | 2mtrx8mtrx6mtr | | | C |
  |3| Should the machine automatic or manual | automatic | O | | |
  |4| What should be the maximum weight of machine |less than 4 kgs | | | C |
  |5| How many nuts should be dispensed at a time | 10 | | | C |
  |6| What should be the budget of your machine | within 4000/- | | | C |
  |7| Do you need a digital display | yes | | F | |
- |8| Which type of design you need | recent compatible unique design | | | C |
- |9| Do you need a nuts reader compartment | yes | |F| |
- |10| Should the machine notify  | yes | |F| |
- |11| Should the machine be userfriendly | yes| O| | |
- |12| Which type of materials should be used |non toxic| | | C|
+ |8| Do you need a nuts reader compartment | yes | |F| |
+ |9| Should the machine notify  | yes | |F| |
+ |10| Should the machine be user-friendly | yes| O| | |
+ 
 
 ## 1.2 Identifying clients objectives 
 |Sl no| Objectives |
@@ -30,22 +29,19 @@ Design a automatic dispensing machine, machine should be portable , it should be
 |Sl No| Functions|
 |-----|----------|
 |1|Digital display|
-|2|Nuts reader |
+|2|no of dispensed nuts|
 |3|Notification  |
-|4|Differentiate the nuts based on its size|
-|5|Not dispense damaged nuts|
-|6|Indicate whether the machine is on or of |
+|4|Indicate whether the machine is on or of |
 ## 1.4 Identify constraints
 |Sl no |constraint |
 |-|---------------|
-|1| Size of the machine|
-|2| Weight of the machine|
-|3| Nuts dispensing at a time|
-|4| Budjet for machine|
-|5| Machine design|
-|6|Non toxic material|
+|1| Size of the machine 2mtr*8mtr*6mtr|
+|2| Weight of the machine 4kg|
+|3| Nuts dispensing at a time 10|
+|4| Budget for machine 4000/-|
+
 ### problem definition version 1.2:-
 
-Design automatic dispensing machine ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size, should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build should not exceed Rs.4000 ,machine should have recent compatible unique design, machine should have non toxic material. It should be able to send notification and it should  differentiate nuts based on its size, Machine should not dispense damaged nuts , it should be able to indicate whether the machine is on or off. 
+Design automatic dispensing machine ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size, should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build should not exceed Rs.4000/- . It should be able to send notification and it should  differentiate nuts based on its size, it should be able to indicate whether the machine is on or off. 
                                      
       
