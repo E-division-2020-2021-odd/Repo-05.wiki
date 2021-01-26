@@ -5,7 +5,7 @@
  |Sl no | Questions | Answer | Objective | Function | Constraint |
  |------|-----------|--------|-----------|----------|------------|
  |1| Should the machine be portable or fixed at a point | portable | O | |  |
- |2| What should the size of machine required? | 2mtrx8mtrx6mtr | | | C |
+ |2| What should the size of machine required? |1.5mtrx1.5mtrx1.5mtr | | | C |
  |3| Should the machine automatic or manual | automatic | O | | |
  |4| What should be the maximum weight of machine |less than 4 kgs | | | C |
  |5| How many nuts should be dispensed at a time | 10 | | | C |
@@ -14,7 +14,8 @@
  |8| Do you need a nuts reader compartment | yes | |F| |
  |9| Should the machine notify  | yes | |F| |
  |10| Should the machine be user-friendly | yes| O| | |
- 
+ |11| Should machine give signal when battery is low |Yes| | |F|
+ |12| Should machine indicate a signal if it is overloaded |Yes| | |F|
 
 ## 1.2 Identifying clients objectives 
 |Sl no| Objectives |
@@ -32,6 +33,8 @@ Design a automatic dispensing machine, machine should be portable , it should be
 |2|no of dispensed nuts|
 |3|Notification  |
 |4|Indicate whether the machine is on or of |
+|5|Machine should give signal when battery is low|
+|6|Machine should indicate a signal if it is overloaded|
 ## 1.4 Identify constraints
 |Sl no |constraint |
 |-|---------------|
@@ -42,6 +45,6 @@ Design a automatic dispensing machine, machine should be portable , it should be
 
 ### problem definition version 1.2:-
 
-Design automatic dispensing machine ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size, should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build should not exceed Rs.4000/- . It should be able to send notification and it should  differentiate nuts based on its size, it should be able to indicate whether the machine is on or off. 
+Design, an "Automatic dispensing machine" ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size of 1.5mtr*1.5mtr*1.5mtr,machine should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build automatic dispensing machine should not exceed Rs.4000/- . It should be able to send notification and , it should be able to indicate whether the machine is on or off, the machine should be able to give a signal if battery is low and should indicate a signal when machine is overloaded. 
                                      
       
