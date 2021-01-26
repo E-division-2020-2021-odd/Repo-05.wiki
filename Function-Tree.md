@@ -1,1 +1,1 @@
-# Function Tree:-                                                                                                                                          ![Function Tree](https://github.com/E-division-2020-2021-odd/Repo-05/blob/main/20210124_224529_1611509398462.jpg?raw=true)
+# Function Tree:-                                                                                                                                          
