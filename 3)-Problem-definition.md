@@ -7,10 +7,10 @@
  |1| Should the machine be portable or fixed at a point | portable | O | |  |
  |2| What should the size of machine required? |1.5mtrx1.5mtrx1.5mtr | | | C |
  |3| Should the machine automatic or manual | automatic | O | | |
- |4| What should be the maximum weight of machine |less than 4 kgs | | | C |
+ |4| What should be the maximum weight of machine |less than 2kgs | | | C |
  |5| How many nuts should be dispensed at a time | 10 | | | C |
  |6| What should be the budget of your machine | within 4000/- | | | C |
- |7| Do you need a digital display | yes | | F | |
+ |7| Do you want to display the information of dispensed nuts| yes | | F | |
  |8| Do you need a nuts reader compartment | yes | |F| |
  |9| Should the machine notify  | yes | |F| |
  |10| Should the machine be user-friendly | yes| O| | |
