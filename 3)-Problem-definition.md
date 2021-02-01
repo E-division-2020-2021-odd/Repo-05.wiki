@@ -14,8 +14,7 @@
  |8| Do you need a nuts reader compartment | yes | |F| |
  |9| Should the machine notify  | yes | |F| |
  |10| Should the machine be user-friendly | yes| O| | |
- |11| Should machine give signal when battery is low |Yes| | |F|
- |12| Should machine indicate a signal if it is overloaded |Yes| | |F|
+  |11| Should machine indicate a signal if it is overloaded |Yes| | |F|
 
 ## 1.2 Identifying clients objectives 
 |Sl no| Objectives |
