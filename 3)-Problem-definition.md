@@ -32,18 +32,17 @@ Design a automatic dispensing machine, machine should be portable , it should be
 |2|no of dispensed nuts|
 |3|Notification  |
 |4|Indicate whether the machine is on or of |
-|5|Machine should give signal when battery is low|
-|6|Machine should indicate a signal if it is overloaded|
+
 ## 1.4 Identify constraints
 |Sl no |constraint |
 |-|---------------|
 |1| Size of the machine 2mtr*8mtr*6mtr|
-|2| Weight of the machine 4kg|
+|2| Weight of the machine 2kg|
 |3| Nuts dispensing at a time 10|
 |4| Budget for machine 4000/-|
 
 ### problem definition version 1.2:-
 
-Design, an "Automatic dispensing machine" ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size of 1.5mtr*1.5mtr*1.5mtr,machine should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build automatic dispensing machine should not exceed Rs.4000/- . It should be able to send notification and , it should be able to indicate whether the machine is on or off, the machine should be able to give a signal if battery is low and should indicate a signal when machine is overloaded. 
+Design, an "Automatic dispensing machine" ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size of 1.5mtr*1.5mtr*1.5mtr,machine should not exceed the weight of 4kg ,it should be able to dispense 10 nuts at a time, budget to build automatic dispensing machine should not exceed Rs.4000/- . It should be able to send notification and , it should be able to indicate whether the machine is on or off. 
                                      
       
