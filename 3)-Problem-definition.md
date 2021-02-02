@@ -29,7 +29,7 @@ Design a automatic dispensing machine, machine should be portable , it should be
 |Sl No| Functions|
 |-----|----------|
 |1|Digital display|
-|2|no of dispensed nuts|
+|2|No of dispensed nuts|
 |3|Notification  |
 |4|Indicate whether the machine is on or of |
 
