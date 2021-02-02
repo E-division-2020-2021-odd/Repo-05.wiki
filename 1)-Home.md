@@ -2,6 +2,6 @@
 |-----|-----|-------|
 |1|Mahesh Sajjan|503|
 |2|Soumya Pattar|511|
-|3|Udaya Kumar|540|
+|3|Uday G|540|
 |4|Shivani|556|
 
