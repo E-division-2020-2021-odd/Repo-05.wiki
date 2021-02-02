@@ -5,7 +5,7 @@
  |Sl no | Questions | Answer | Objective | Function | Constraint |
  |------|-----------|--------|-----------|----------|------------|
  |1| Should the machine be portable or fixed at a point | portable | O | |  |
- |2| What should the size of machine required? |1.5mtrx1.5mtrx1.5mtr | | | C |
+ |2| What should be the size of machine required? |1.5mtrx1.5mtrx1.5mtr | | | C |
  |3| Should the machine automatic or manual | automatic | O | | |
  |4| What should be the maximum weight of machine |less than 2kgs | | | C |
  |5| How many nuts should be dispensed at a time | 10 | | | C |
