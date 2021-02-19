@@ -9,3 +9,26 @@
 
 ## Copncept Design 4
   ![](https://github.com/E-division-2020-2021-odd/Repo-05/blob/main/concept%20design.jpg)
+
+
+# PUGH Chart
+## Weightage for standard objectives
+|Objectives|Weightage|
+|----------|---------|
+|Safety|
+|Ease of use|
+|Portability|
+|Use of standard parts|
+|Cost|
+
+PUGH Chart
+|Objective|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|---------|---------|---------|---------|---------|---------|
+|Safety|
+|Ease of use|
+|Portability|
+|Use of standard|
+|Cost|
+|+score|
+|-score|
+|total|
