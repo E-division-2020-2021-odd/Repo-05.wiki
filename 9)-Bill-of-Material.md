@@ -1,4 +1,4 @@
-|Sl.no|Component|Quantity|Price|material with which part is made up of|Fabrication if needed|
+|Sl.no|Component|Quantity|Price|Material with which part is made up of|Fabrication if needed|
 |-----|---------|--------|-----|--------------------------------------|---------------------|
 |01   |Inductive sensor|01|285/-|-|
 |02|Servo motor|01|210/-|-|
@@ -10,6 +10,6 @@
 |08|Display board|01|455/-|-|
 |09|Dispensed nuts collector|01|100/-|acrylic sheet|cuting and bending|
 |10|Others expenditure|-|1000/-|
-|11|Storing unit| 1  |150|acrylic sheet|cuting and bendig|
+|11|Storing unit| 1  |150|Acrylic sheet|cuting and bendig|
 |  |                  | |      |
 |  |                  | |Total=4000/-|
