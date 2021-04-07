@@ -10,6 +10,6 @@
 |08|Dispensed nuts collector|01|100/-|Acrylic sheet|Cutting and bending|
 |09|Others expenditure|-|1000/-|
 |10|Storing unit| 1  |150|Acrylic sheet|Cutting and bendig|
-|12|Relay|02|300/-|||
+|11|Relay|02|300/-|||
 |  |     |  |     |||
 |  |                  | |Total=4000/-|
