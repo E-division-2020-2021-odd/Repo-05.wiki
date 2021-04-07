@@ -7,10 +7,9 @@
 |05|Arduino MEGA|01|850/-|-|
 |06|Bread board|01|100/-|-|-|
 |07|Nuts|10-20|200-300/-|-|
-|08|Display board|01|455/-|-|
-|09|Dispensed nuts collector|01|100/-|Acrylic sheet|Cutting and bending|
-|10|Others expenditure|-|1000/-|
-|11|Storing unit| 1  |150|Acrylic sheet|Cutting and bendig|
+|08|Dispensed nuts collector|01|100/-|Acrylic sheet|Cutting and bending|
+|09|Others expenditure|-|1000/-|
+|10|Storing unit| 1  |150|Acrylic sheet|Cutting and bendig|
 |12|Relay|02|300/-|||
 |  |     |  |     |||
 |  |                  | |Total=4000/-|
