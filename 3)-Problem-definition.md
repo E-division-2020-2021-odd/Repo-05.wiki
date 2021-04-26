@@ -5,7 +5,7 @@
  |Sl no | Questions | Answer | Objective | Function | Constraint |
  |------|-----------|--------|-----------|----------|------------|
  |1| Should the machine be portable or fixed at a point | portable | O | |  |
- |2| What should be the size of machine required? |1.5mtrx1.5mtrx1.5mtr | | | C |
+ |2| What should be the size of machine required? |10inchx10inchx10inch | | | C |
  |3| Should the machine automatic or manual | automatic | O | | |
  |4| What should be the maximum weight of machine | 2kgs | | | C 
  |5| What should be the budget of your machine | within 4000/- | | | C |
@@ -33,12 +33,12 @@ Design a automatic dispensing machine, machine should be portable , it should be
 ## 1.4 Identify constraints
 |Sl no |constraint |
 |-|---------------|
-|1| Size of the machine 1.5mtr*1.5mtr*1.5mtr|
+|1| Size of the machine 10inch*10inch*10inch|
 |2| Weight of the machine 2kg|
 |3| Budget for machine 4000/-|
 
 ### problem definition version 1.2:-
 
-Design, an "Automatic Nuts dispensing machine" ,that should be portable ,it should be hygienic and user friendly .Machine should not exceed the given size of 1.5mtr*1.5mtr*1.5mtr,machine should not exceed the weight of 2kg , budget to build automatic nuts dispensing machine should not exceed Rs.4000/- .Indication through buzzer.
+Design, an "Automatic Nuts dispensing machine" ,that should be portable ,it should be user friendly .Machine should not exceed the given size of 10inch*10inch*10inch,machine should not exceed the weight of 2kg , budget to build automatic nuts dispensing machine should not exceed Rs.4000/- .Indication through buzzer.
                                      
       
